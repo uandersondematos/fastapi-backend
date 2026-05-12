@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f58e;
+    margin: 0;
+    padding: 20px;
+}
+
+img {
+    border-radius: 50%;
+    display: block;
+    margin: 10px auto;
+}
+
+#logo_python {
+    width: 100px;
+    height: auto;
+    
+}
+
+#logo_django {
+    width: 50px;
+    
+}
+
+p {
+    padding: 5px;
+}
+
+p.principal {
+    border: 1px dashed black;
+    text-align: center;
+    font-size: 18px;
+    color: #333;
+}
+
+p.aviso {
+    border: 4px solid red;
+    text-align: center;
+    font-size: 18px;
+    color: #333;
+}
